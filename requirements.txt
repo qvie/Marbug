@@ -1,0 +1,12 @@
+pandas
+numpy
+sqlalchemy
+psycopg2-binary
+scikit-learn
+openpyxl
+python-dotenv
+langchain
+langchain-openai
+fastapi
+uvicorn[standard]
+python-multipart

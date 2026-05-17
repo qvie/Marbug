@@ -1,0 +1,5 @@
+﻿clusterId,clusterName,clusterDescription
+0,Khách hàng Săn khuyến mãi,"Nhóm khách hàng có đặc điểm mua khối lượng nhỏ, chi tiêu thấp, tần suất mua cao, lâu chưa mua."
+1,Khách hàng Vãng lai,"Nhóm khách hàng có đặc điểm mua khối lượng nhỏ, chi tiêu thấp, mua không thường xuyên, mua gần đây."
+2,Khách hàng Giá trị cao,"Nhóm khách hàng có đặc điểm mua khối lượng lớn, chi tiêu cao, số hóa đơn nhiều, mua không thường xuyên."
+3,Khách hàng Thông thường,"Nhóm khách hàng có đặc điểm mua khối lượng nhỏ, chi tiêu thấp, mua không thường xuyên, lâu chưa mua."
